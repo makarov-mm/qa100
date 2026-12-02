@@ -75,6 +75,9 @@ InterviewKnowledgeBase/
 
 - Rust
   - [Junior](Languages/Rust/Junior.md)
+  - [JuniorPlus](Languages/Rust/JuniorPlus.md)
+  - [Middle](Languages/Rust/Middle.md)
+  - [Senior](Languages/Rust/Senior.md)
 
 ### Topics
 
@@ -91,9 +94,7 @@ InterviewKnowledgeBase/
 - C
 - C++
 - Java
-- Rust
 - JavaScript
-- SQL
 - HTML
 - CSS
 
