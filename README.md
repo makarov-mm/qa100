@@ -62,27 +62,27 @@ InterviewKnowledgeBase/
 ### Languages
 
 - CSharp
-  - Junior.md
-  - JuniorPlus.md
-  - Middle.md
-  - Senior.md
+  - [Junior](Languages/CSharp/Junior.md)
+  - [JuniorPlus](Languages/CSharp/JuniorPlus.md)
+  - [Middle](Languages/CSharp/Middle.md)
+  - [Senior](Languages/CSharp/Senior.md)
 
 - SQL
-  - Junior.md
-  - JuniorPlus.md
-  - Middle.md
-  - Senior.md
+  - [Junior](Languages/SQL/Junior.md)
+  - [JuniorPlus](Languages/SQL/JuniorPlus.md)
+  - [Middle](Languages/SQL/Middle.md)
+  - [Senior](Languages/SQL/Senior.md)
 
 - Rust
-  - Junior.md
+  - [Junior](Languages/Rust/Junior.md)
 
 ### Topics
 
 - ApplicationArchitecture
-  - Junior.md
-  - JuniorPlus.md
-  - Middle.md
-  - Senior.md
+  - [Junior](Topics/ApplicationArchitecture/Junior.md)
+  - [JuniorPlus](Topics/ApplicationArchitecture/JuniorPlus.md)
+  - [Middle](Topics/ApplicationArchitecture/Middle.md)
+  - [Senior](Topics/ApplicationArchitecture/Senior.md)
 
 ## Planned Content
 
