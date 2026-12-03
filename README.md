@@ -157,6 +157,12 @@ InterviewKnowledgeBase/
   - [Middle](Languages/Rust/Middle.md)
   - [Senior](Languages/Rust/Senior.md)
 
+- [C](Languages/C/README.md) — [Junior](Languages/C/Junior.md), [JuniorPlus](Languages/C/JuniorPlus.md), [Middle](Languages/C/Middle.md), [Senior](Languages/C/Senior.md)
+- [Java](Languages/Java/README.md) — [Junior](Languages/Java/Junior.md), [JuniorPlus](Languages/Java/JuniorPlus.md), [Middle](Languages/Java/Middle.md), [Senior](Languages/Java/Senior.md)
+- [JavaScript](Languages/JavaScript/README.md) — [Junior](Languages/JavaScript/Junior.md), [JuniorPlus](Languages/JavaScript/JuniorPlus.md), [Middle](Languages/JavaScript/Middle.md), [Senior](Languages/JavaScript/Senior.md)
+- [HTML](Languages/HTML/README.md) — [Junior](Languages/HTML/Junior.md), [JuniorPlus](Languages/HTML/JuniorPlus.md), [Middle](Languages/HTML/Middle.md), [Senior](Languages/HTML/Senior.md)
+- [CSS](Languages/CSS/README.md) — [Junior](Languages/CSS/Junior.md), [JuniorPlus](Languages/CSS/JuniorPlus.md), [Middle](Languages/CSS/Middle.md), [Senior](Languages/CSS/Senior.md)
+
 ### Natural Languages
 
 [Language practice for Russian speakers](NaturalLanguages/README.md) includes situational questions, sample answers, and explanations for levels A1–C2.
@@ -169,17 +175,27 @@ InterviewKnowledgeBase/
 
 - [Git](Technologies/Git/README.md) — [Junior](Technologies/Git/Junior.md), [JuniorPlus](Technologies/Git/JuniorPlus.md), [Middle](Technologies/Git/Middle.md), [Senior](Technologies/Git/Senior.md)
 - [OpenGL](Technologies/OpenGL/README.md) — [Junior](Technologies/OpenGL/Junior.md), [JuniorPlus](Technologies/OpenGL/JuniorPlus.md), [Middle](Technologies/OpenGL/Middle.md), [Senior](Technologies/OpenGL/Senior.md)
+- [Angular](Technologies/Angular/README.md) — [Junior](Technologies/Angular/Junior.md), [JuniorPlus](Technologies/Angular/JuniorPlus.md), [Middle](Technologies/Angular/Middle.md), [Senior](Technologies/Angular/Senior.md)
+- [React](Technologies/React/README.md) — [Junior](Technologies/React/Junior.md), [JuniorPlus](Technologies/React/JuniorPlus.md), [Middle](Technologies/React/Middle.md), [Senior](Technologies/React/Senior.md)
+- [Windows Forms](Technologies/WinForms/README.md) — [Junior](Technologies/WinForms/Junior.md), [JuniorPlus](Technologies/WinForms/JuniorPlus.md), [Middle](Technologies/WinForms/Middle.md), [Senior](Technologies/WinForms/Senior.md)
+- [WPF](Technologies/WPF/README.md) — [Junior](Technologies/WPF/Junior.md), [JuniorPlus](Technologies/WPF/JuniorPlus.md), [Middle](Technologies/WPF/Middle.md), [Senior](Technologies/WPF/Senior.md)
+- [.NET MAUI](Technologies/MAUI/README.md) — [Junior](Technologies/MAUI/Junior.md), [JuniorPlus](Technologies/MAUI/JuniorPlus.md), [Middle](Technologies/MAUI/Middle.md), [Senior](Technologies/MAUI/Senior.md)
+- [Windows API (Win32)](Technologies/WinAPI/README.md) — [Junior](Technologies/WinAPI/Junior.md), [JuniorPlus](Technologies/WinAPI/JuniorPlus.md), [Middle](Technologies/WinAPI/Middle.md), [Senior](Technologies/WinAPI/Senior.md)
 
 ### Topics
 
 - [Artificial Intelligence](Topics/ArtificialIntelligence/README.md) — [Junior](Topics/ArtificialIntelligence/Junior.md), [JuniorPlus](Topics/ArtificialIntelligence/JuniorPlus.md), [Middle](Topics/ArtificialIntelligence/Middle.md), [Senior](Topics/ArtificialIntelligence/Senior.md)
 - [Data Science](Topics/DataScience/README.md) — [Junior](Topics/DataScience/Junior.md), [JuniorPlus](Topics/DataScience/JuniorPlus.md), [Middle](Topics/DataScience/Middle.md), [Senior](Topics/DataScience/Senior.md)
-
-- ApplicationArchitecture
-  - [Junior](Topics/ApplicationArchitecture/Junior.md)
-  - [JuniorPlus](Topics/ApplicationArchitecture/JuniorPlus.md)
-  - [Middle](Topics/ApplicationArchitecture/Middle.md)
-  - [Senior](Topics/ApplicationArchitecture/Senior.md)
+- [Application Architecture](Topics/ApplicationArchitecture/README.md) — [Junior](Topics/ApplicationArchitecture/Junior.md), [JuniorPlus](Topics/ApplicationArchitecture/JuniorPlus.md), [Middle](Topics/ApplicationArchitecture/Middle.md), [Senior](Topics/ApplicationArchitecture/Senior.md)
+- [Design Patterns](Topics/DesignPatterns/README.md) — [Junior](Topics/DesignPatterns/Junior.md), [JuniorPlus](Topics/DesignPatterns/JuniorPlus.md), [Middle](Topics/DesignPatterns/Middle.md), [Senior](Topics/DesignPatterns/Senior.md)
+- [System Design](Topics/SystemDesign/README.md) — [Junior](Topics/SystemDesign/Junior.md), [JuniorPlus](Topics/SystemDesign/JuniorPlus.md), [Middle](Topics/SystemDesign/Middle.md), [Senior](Topics/SystemDesign/Senior.md)
+- [Algorithms](Topics/Algorithms/README.md) — [Junior](Topics/Algorithms/Junior.md), [JuniorPlus](Topics/Algorithms/JuniorPlus.md), [Middle](Topics/Algorithms/Middle.md), [Senior](Topics/Algorithms/Senior.md)
+- [Data Structures](Topics/DataStructures/README.md) — [Junior](Topics/DataStructures/Junior.md), [JuniorPlus](Topics/DataStructures/JuniorPlus.md), [Middle](Topics/DataStructures/Middle.md), [Senior](Topics/DataStructures/Senior.md)
+- [Databases](Topics/Databases/README.md) — [Junior](Topics/Databases/Junior.md), [JuniorPlus](Topics/Databases/JuniorPlus.md), [Middle](Topics/Databases/Middle.md), [Senior](Topics/Databases/Senior.md)
+- [Multithreading](Topics/Multithreading/README.md) — [Junior](Topics/Multithreading/Junior.md), [JuniorPlus](Topics/Multithreading/JuniorPlus.md), [Middle](Topics/Multithreading/Middle.md), [Senior](Topics/Multithreading/Senior.md)
+- [Networking](Topics/Networking/README.md) — [Junior](Topics/Networking/Junior.md), [JuniorPlus](Topics/Networking/JuniorPlus.md), [Middle](Topics/Networking/Middle.md), [Senior](Topics/Networking/Senior.md)
+- [Testing](Topics/Testing/README.md) — [Junior](Topics/Testing/Junior.md), [JuniorPlus](Topics/Testing/JuniorPlus.md), [Middle](Topics/Testing/Middle.md), [Senior](Topics/Testing/Senior.md)
+- [Security](Topics/Security/README.md) — [Junior](Topics/Security/Junior.md), [JuniorPlus](Topics/Security/JuniorPlus.md), [Middle](Topics/Security/Middle.md), [Senior](Topics/Security/Senior.md)
 
 ## Starter Collections
 
@@ -204,38 +220,6 @@ Each technical collection has one question and answer at each of the four interv
 ### Natural languages
 
 - [Russian](NaturalLanguages/Russian/README.md) · [Ukrainian](NaturalLanguages/Ukrainian/README.md)
-
-## Planned Content
-
-### Languages
-
-- C
-- Java
-- JavaScript
-- HTML
-- CSS
-
-### Technologies
-
-- Angular
-- React
-- WinForms
-- WPF
-- MAUI
-- WinAPI
-
-### Topics
-
-- Application Architecture
-- Design Patterns
-- System Design
-- Algorithms
-- Data Structures
-- Databases
-- Multithreading
-- Networking
-- Testing
-- Security
 
 ## Notes
 
