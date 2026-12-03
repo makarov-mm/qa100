@@ -49,6 +49,7 @@ InterviewKnowledgeBase/
 │   ├── English/
 │   └── French/
 ├── Technologies/
+│   ├── Git/
 │   ├── Angular/
 │   ├── React/
 │   ├── WinForms/
@@ -107,6 +108,11 @@ InterviewKnowledgeBase/
 - [English](NaturalLanguages/English/README.md)
 - [French](NaturalLanguages/French/README.md)
 
+### Technologies
+
+- [Git](Technologies/Git/README.md) — [Junior](Technologies/Git/Junior.md), [JuniorPlus](Technologies/Git/JuniorPlus.md), [Middle](Technologies/Git/Middle.md), [Senior](Technologies/Git/Senior.md)
+- [OpenGL](Technologies/OpenGL/README.md) — [Junior](Technologies/OpenGL/Junior.md), [JuniorPlus](Technologies/OpenGL/JuniorPlus.md), [Middle](Technologies/OpenGL/Middle.md), [Senior](Technologies/OpenGL/Senior.md)
+
 ### Topics
 
 - [Artificial Intelligence](Topics/ArtificialIntelligence/README.md) — [Junior](Topics/ArtificialIntelligence/Junior.md), [JuniorPlus](Topics/ArtificialIntelligence/JuniorPlus.md), [Middle](Topics/ArtificialIntelligence/Middle.md), [Senior](Topics/ArtificialIntelligence/Senior.md)
@@ -136,7 +142,6 @@ InterviewKnowledgeBase/
 - WPF
 - MAUI
 - WinAPI
-- OpenGL
 
 ### Topics
 
