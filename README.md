@@ -43,11 +43,29 @@ InterviewKnowledgeBase/
 │   ├── JavaScript/
 │   ├── SQL/
 │   ├── HTML/
-│   └── CSS/
+│   ├── CSS/
+│   ├── Bash/
+│   ├── Elixir/
+│   ├── Erlang/
+│   ├── GLSL/
+│   ├── HLSL/
+│   ├── Less/
+│   ├── MSL/
+│   ├── ObjectPascal/
+│   ├── PHP/
+│   ├── PowerShell/
+│   ├── Python/
+│   ├── Sass/
+│   ├── Swift/
+│   ├── TSQL/
+│   ├── TypeScript/
+│   └── XAML/
 ├── NaturalLanguages/
 │   ├── German/
 │   ├── English/
-│   └── French/
+│   ├── French/
+│   ├── Russian/
+│   └── Ukrainian/
 ├── Technologies/
 │   ├── Git/
 │   ├── Angular/
@@ -56,7 +74,46 @@ InterviewKnowledgeBase/
 │   ├── WPF/
 │   ├── MAUI/
 │   ├── WinAPI/
-│   └── OpenGL/
+│   ├── OpenGL/
+│   ├── ApacheHTTPServer/
+│   ├── AspNetCore/
+│   ├── AspNetMvc/
+│   ├── Azure/
+│   ├── Blazor/
+│   ├── CICD/
+│   ├── CMSThemes/
+│   ├── CUDA/
+│   ├── Direct2D/
+│   ├── Direct3D12/
+│   ├── Docker/
+│   ├── DotNet/
+│   ├── EntityFramework/
+│   ├── GDIPlus/
+│   ├── Hibernate/
+│   ├── IIS/
+│   ├── Ionic/
+│   ├── JQuery/
+│   ├── LINQ/
+│   ├── Linux/
+│   ├── Localization/
+│   ├── Metal/
+│   ├── MicrosoftStore/
+│   ├── MVVM/
+│   ├── MySQL/
+│   ├── NodeJS/
+│   ├── OpenCL/
+│   ├── PostgreSQL/
+│   ├── RestApis/
+│   ├── SimulationEngines/
+│   ├── SqlServer/
+│   ├── StaticAnalysis/
+│   ├── Steamworks/
+│   ├── Subversion/
+│   ├── Vulkan/
+│   ├── WebForms/
+│   ├── WebGL/
+│   ├── WindowsServer/
+│   └── Xamarin/
 └── Topics/
     ├── ArtificialIntelligence/
     ├── DataScience/
@@ -123,6 +180,30 @@ InterviewKnowledgeBase/
   - [JuniorPlus](Topics/ApplicationArchitecture/JuniorPlus.md)
   - [Middle](Topics/ApplicationArchitecture/Middle.md)
   - [Senior](Topics/ApplicationArchitecture/Senior.md)
+
+## Starter Collections
+
+Each technical collection has one question and answer at each of the four interview levels. The Russian and Ukrainian collections have one practice card per level from A1 to C2.
+
+### Languages
+
+- **Programming** — [Python](Languages/Python/README.md) · [TypeScript](Languages/TypeScript/README.md) · [Swift](Languages/Swift/README.md) · [Object Pascal (Delphi)](Languages/ObjectPascal/README.md) · [Erlang](Languages/Erlang/README.md) · [Elixir](Languages/Elixir/README.md) · [PHP](Languages/PHP/README.md)
+- **Scripting and markup** — [PowerShell](Languages/PowerShell/README.md) · [Bash](Languages/Bash/README.md) · [XAML](Languages/XAML/README.md) · [Less](Languages/Less/README.md) · [Sass and SCSS](Languages/Sass/README.md)
+- **Data and shader languages** — [Transact-SQL (T-SQL)](Languages/TSQL/README.md) · [GLSL](Languages/GLSL/README.md) · [HLSL](Languages/HLSL/README.md) · [Metal Shading Language (MSL)](Languages/MSL/README.md)
+
+### Technologies
+
+- **.NET and backend** — [.NET](Technologies/DotNet/README.md) · [ASP.NET Core](Technologies/AspNetCore/README.md) · [ASP.NET MVC (.NET Framework)](Technologies/AspNetMvc/README.md) · [ASP.NET Web Forms](Technologies/WebForms/README.md) · [LINQ](Technologies/LINQ/README.md) · [Model–View–ViewModel (MVVM)](Technologies/MVVM/README.md)
+- **Data access** — [Entity Framework and EF Core](Technologies/EntityFramework/README.md) · [Hibernate ORM](Technologies/Hibernate/README.md)
+- **Databases** — [Microsoft SQL Server](Technologies/SqlServer/README.md) · [PostgreSQL](Technologies/PostgreSQL/README.md) · [MySQL](Technologies/MySQL/README.md)
+- **Web and mobile** — [Blazor](Technologies/Blazor/README.md) · [Node.js](Technologies/NodeJS/README.md) · [jQuery and AJAX](Technologies/JQuery/README.md) · [Xamarin](Technologies/Xamarin/README.md) · [Ionic](Technologies/Ionic/README.md) · [REST APIs and JSON](Technologies/RestApis/README.md)
+- **Infrastructure and delivery** — [Windows Server](Technologies/WindowsServer/README.md) · [Internet Information Services (IIS)](Technologies/IIS/README.md) · [Linux](Technologies/Linux/README.md) · [Apache HTTP Server](Technologies/ApacheHTTPServer/README.md) · [Docker](Technologies/Docker/README.md) · [Microsoft Azure](Technologies/Azure/README.md) · [CI/CD pipelines](Technologies/CICD/README.md) · [Apache Subversion (SVN)](Technologies/Subversion/README.md) · [Static analysis](Technologies/StaticAnalysis/README.md)
+- **Graphics and compute** — [Vulkan](Technologies/Vulkan/README.md) · [Direct3D 12 (DirectX 12)](Technologies/Direct3D12/README.md) · [Metal](Technologies/Metal/README.md) · [CUDA](Technologies/CUDA/README.md) · [OpenCL](Technologies/OpenCL/README.md) · [WebGL](Technologies/WebGL/README.md) · [GDI+](Technologies/GDIPlus/README.md) · [Direct2D](Technologies/Direct2D/README.md) · [Numerical simulation engines](Technologies/SimulationEngines/README.md)
+- **Distribution and integration** — [Steamworks](Technologies/Steamworks/README.md) · [Microsoft Store](Technologies/MicrosoftStore/README.md) · [CMS theme export](Technologies/CMSThemes/README.md) · [Desktop localization and input methods](Technologies/Localization/README.md)
+
+### Natural languages
+
+- [Russian](NaturalLanguages/Russian/README.md) · [Ukrainian](NaturalLanguages/Ukrainian/README.md)
 
 ## Planned Content
 
