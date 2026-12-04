@@ -2,12 +2,14 @@
 
 OpenGL Shading Language stages, interfaces, and numerical behavior.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What does a vertex shader write to gl_Position?
-- [JuniorPlus](JuniorPlus.md) — How does a varying value reach a GLSL fragment shader?
-- [Middle](Middle.md) — Why can a GLSL uniform block disagree with a host structure?
-- [Senior](Senior.md) — How do you isolate a precision problem shared by several shader variants?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Versions, stages, types, swizzles, interfaces, uniforms, texturing |
+| [JuniorPlus](JuniorPlus.md) | 25 | Interpolation, std140/std430, SSBOs, compute, barriers, derivatives |
+| [Middle](Middle.md) | 25 | Layout verification, reductions, subgroups, shadows, deferred, API porting |
+| [Senior](Senior.md) | 25 | Shader systems, variants, GPU verification, determinism, cross-platform |
 
 ## Related reading
 

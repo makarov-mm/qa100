@@ -2,12 +2,14 @@
 
 Stylesheet preprocessing, variables, mixins, and generated CSS.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What does a Less compiler produce?
-- [JuniorPlus](JuniorPlus.md) — When is a mixin preferable to repeating declarations?
-- [Middle](Middle.md) — How can nested rules unexpectedly increase selector specificity?
-- [Senior](Senior.md) — How would you verify a migration away from a legacy Less theme?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Variables, nesting, mixins, operations, imports, compilation |
+| [JuniorPlus](JuniorPlus.md) | 25 | Extend vs mixins, lazy evaluation, theming, detached rulesets, Less 4 math |
+| [Middle](Middle.md) | 25 | Tokens, output analysis, PostCSS, utilities with each(), custom properties |
+| [Senior](Senior.md) | 25 | Migration away from Less, equivalence checks, governance, multi-brand themes |
 
 ## Related reading
 

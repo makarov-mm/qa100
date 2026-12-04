@@ -2,9 +2,11 @@
 
 Backend services, numerical reference calculations, and verification scripts.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — Why would a function use a tuple for a coordinate pair?
-- [JuniorPlus](JuniorPlus.md) — Why can a default argument of an empty list leak data between calls?
-- [Middle](Middle.md) — How can a reference script compare two floating-point solver results?
-- [Senior](Senior.md) — How do you keep a Python reference implementation independent from a production solver?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Collections, types, exceptions, files, packaging, testing basics |
+| [JuniorPlus](JuniorPlus.md) | 25 | Generators, decorators, scope, NumPy basics, logging, concurrency choices |
+| [Middle](Middle.md) | 25 | Memory, profiling, Numba, asyncio, FastAPI, typing, numerical verification |
+| [Senior](Senior.md) | 25 | Scaling services, typing large codebases, verification frameworks, extensions |

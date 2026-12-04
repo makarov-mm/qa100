@@ -2,12 +2,14 @@
 
 Typed browser applications, API contracts, and Angular integration.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What does an optional property mean when reading an object?
-- [JuniorPlus](JuniorPlus.md) — How does a discriminated union help represent a loading screen?
-- [Middle](Middle.md) — Why validate JSON even if a TypeScript interface describes the response?
-- [Senior](Senior.md) — How would you migrate a shared API type without breaking all frontend clients at once?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Strict mode, unions, narrowing, unknown, generics, utility types |
+| [JuniorPlus](JuniorPlus.md) | 25 | Exhaustiveness, keyof, mapped types, branded types, satisfies, modules |
+| [Middle](Middle.md) | 25 | Conditional types, schema validation, project references, library publishing |
+| [Senior](Senior.md) | 25 | Organization standards, contracts, monorepos, dual packages, migrations |
 
 ## Related reading
 

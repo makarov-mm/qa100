@@ -2,12 +2,14 @@
 
 SQL Server's query and procedural language, including batches and transaction handling.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What does a variable beginning with @ represent in a T-SQL batch?
-- [JuniorPlus](JuniorPlus.md) — Why does TOP need ORDER BY for a reproducible top-ten report?
-- [Middle](Middle.md) — How can a T-SQL procedure inspect transaction state after an error?
-- [Senior](Senior.md) — How would you diagnose one stored procedure that is fast for most tenants and slow for one?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Batches, variables, types, TOP, OUTPUT, TRY/CATCH, procedures, transactions |
+| [JuniorPlus](JuniorPlus.md) | 25 | Window functions, APPLY, upserts, TVPs, isolation, XACT_STATE, JSON |
+| [Middle](Middle.md) | 25 | Error handling patterns, parameter sniffing, Query Store, waits, indexing |
+| [Senior](Senior.md) | 25 | Instance tuning, tenant skew, upgrades, HA, security, migration to Azure |
 
 ## Related reading
 

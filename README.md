@@ -162,6 +162,22 @@ InterviewKnowledgeBase/
 - [JavaScript](Languages/JavaScript/README.md) — [Junior](Languages/JavaScript/Junior.md), [JuniorPlus](Languages/JavaScript/JuniorPlus.md), [Middle](Languages/JavaScript/Middle.md), [Senior](Languages/JavaScript/Senior.md)
 - [HTML](Languages/HTML/README.md) — [Junior](Languages/HTML/Junior.md), [JuniorPlus](Languages/HTML/JuniorPlus.md), [Middle](Languages/HTML/Middle.md), [Senior](Languages/HTML/Senior.md)
 - [CSS](Languages/CSS/README.md) — [Junior](Languages/CSS/Junior.md), [JuniorPlus](Languages/CSS/JuniorPlus.md), [Middle](Languages/CSS/Middle.md), [Senior](Languages/CSS/Senior.md)
+- [Python](Languages/Python/README.md) — [Junior](Languages/Python/Junior.md), [JuniorPlus](Languages/Python/JuniorPlus.md), [Middle](Languages/Python/Middle.md), [Senior](Languages/Python/Senior.md)
+- [TypeScript](Languages/TypeScript/README.md) — [Junior](Languages/TypeScript/Junior.md), [JuniorPlus](Languages/TypeScript/JuniorPlus.md), [Middle](Languages/TypeScript/Middle.md), [Senior](Languages/TypeScript/Senior.md)
+- [Swift](Languages/Swift/README.md) — [Junior](Languages/Swift/Junior.md), [JuniorPlus](Languages/Swift/JuniorPlus.md), [Middle](Languages/Swift/Middle.md), [Senior](Languages/Swift/Senior.md)
+- [Object Pascal (Delphi)](Languages/ObjectPascal/README.md) — [Junior](Languages/ObjectPascal/Junior.md), [JuniorPlus](Languages/ObjectPascal/JuniorPlus.md), [Middle](Languages/ObjectPascal/Middle.md), [Senior](Languages/ObjectPascal/Senior.md)
+- [Erlang](Languages/Erlang/README.md) — [Junior](Languages/Erlang/Junior.md), [JuniorPlus](Languages/Erlang/JuniorPlus.md), [Middle](Languages/Erlang/Middle.md), [Senior](Languages/Erlang/Senior.md)
+- [Elixir](Languages/Elixir/README.md) — [Junior](Languages/Elixir/Junior.md), [JuniorPlus](Languages/Elixir/JuniorPlus.md), [Middle](Languages/Elixir/Middle.md), [Senior](Languages/Elixir/Senior.md)
+- [PHP](Languages/PHP/README.md) — [Junior](Languages/PHP/Junior.md), [JuniorPlus](Languages/PHP/JuniorPlus.md), [Middle](Languages/PHP/Middle.md), [Senior](Languages/PHP/Senior.md)
+- [PowerShell](Languages/PowerShell/README.md) — [Junior](Languages/PowerShell/Junior.md), [JuniorPlus](Languages/PowerShell/JuniorPlus.md), [Middle](Languages/PowerShell/Middle.md), [Senior](Languages/PowerShell/Senior.md)
+- [Bash](Languages/Bash/README.md) — [Junior](Languages/Bash/Junior.md), [JuniorPlus](Languages/Bash/JuniorPlus.md), [Middle](Languages/Bash/Middle.md), [Senior](Languages/Bash/Senior.md)
+- [XAML](Languages/XAML/README.md) — [Junior](Languages/XAML/Junior.md), [JuniorPlus](Languages/XAML/JuniorPlus.md), [Middle](Languages/XAML/Middle.md), [Senior](Languages/XAML/Senior.md)
+- [Less](Languages/Less/README.md) — [Junior](Languages/Less/Junior.md), [JuniorPlus](Languages/Less/JuniorPlus.md), [Middle](Languages/Less/Middle.md), [Senior](Languages/Less/Senior.md)
+- [Sass and SCSS](Languages/Sass/README.md) — [Junior](Languages/Sass/Junior.md), [JuniorPlus](Languages/Sass/JuniorPlus.md), [Middle](Languages/Sass/Middle.md), [Senior](Languages/Sass/Senior.md)
+- [Transact-SQL (T-SQL)](Languages/TSQL/README.md) — [Junior](Languages/TSQL/Junior.md), [JuniorPlus](Languages/TSQL/JuniorPlus.md), [Middle](Languages/TSQL/Middle.md), [Senior](Languages/TSQL/Senior.md)
+- [GLSL](Languages/GLSL/README.md) — [Junior](Languages/GLSL/Junior.md), [JuniorPlus](Languages/GLSL/JuniorPlus.md), [Middle](Languages/GLSL/Middle.md), [Senior](Languages/GLSL/Senior.md)
+- [HLSL](Languages/HLSL/README.md) — [Junior](Languages/HLSL/Junior.md), [JuniorPlus](Languages/HLSL/JuniorPlus.md), [Middle](Languages/HLSL/Middle.md), [Senior](Languages/HLSL/Senior.md)
+- [Metal Shading Language (MSL)](Languages/MSL/README.md) — [Junior](Languages/MSL/Junior.md), [JuniorPlus](Languages/MSL/JuniorPlus.md), [Middle](Languages/MSL/Middle.md), [Senior](Languages/MSL/Senior.md)
 
 ### Natural Languages
 
@@ -200,12 +216,6 @@ InterviewKnowledgeBase/
 ## Starter Collections
 
 Each technical collection has one question and answer at each of the four interview levels. The Russian and Ukrainian collections have one practice card per level from A1 to C2.
-
-### Languages
-
-- **Programming** — [Python](Languages/Python/README.md) · [TypeScript](Languages/TypeScript/README.md) · [Swift](Languages/Swift/README.md) · [Object Pascal (Delphi)](Languages/ObjectPascal/README.md) · [Erlang](Languages/Erlang/README.md) · [Elixir](Languages/Elixir/README.md) · [PHP](Languages/PHP/README.md)
-- **Scripting and markup** — [PowerShell](Languages/PowerShell/README.md) · [Bash](Languages/Bash/README.md) · [XAML](Languages/XAML/README.md) · [Less](Languages/Less/README.md) · [Sass and SCSS](Languages/Sass/README.md)
-- **Data and shader languages** — [Transact-SQL (T-SQL)](Languages/TSQL/README.md) · [GLSL](Languages/GLSL/README.md) · [HLSL](Languages/HLSL/README.md) · [Metal Shading Language (MSL)](Languages/MSL/README.md)
 
 ### Technologies
 

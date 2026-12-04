@@ -2,9 +2,11 @@
 
 Delphi language features and incremental maintenance of legacy desktop code.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What is the difference between a unit's interface and implementation sections?
-- [JuniorPlus](JuniorPlus.md) — How can a Delphi procedure release an owned object if an exception occurs?
-- [Middle](Middle.md) — Why move numerical logic out of a form event handler?
-- [Senior](Senior.md) — How would you verify a Delphi-to-.NET solver port?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Units, parameters, strings, classes, ownership, exceptions, VCL basics |
+| [JuniorPlus](JuniorPlus.md) | 25 | Owner vs Parent, interfaces, generics, threads, FireDAC, memory leaks |
+| [Middle](Middle.md) | 25 | Legacy refactoring, Unicode and 64-bit migration, DLL interop, CI, verification |
+| [Senior](Senior.md) | 25 | Maintain vs port decisions, .NET migration, solver equivalence, team and toolchain risk |

@@ -2,9 +2,11 @@
 
 Server-side web applications and generated database-backed applications.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — How does a submitted form value reach a PHP handler?
-- [JuniorPlus](JuniorPlus.md) — How should a handler pass user-supplied values to a SQL statement?
-- [Middle](Middle.md) — Why escape a stored value when rendering it into HTML?
-- [Senior](Senior.md) — How would you test a generator that emits PHP applications?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Request handling, types, arrays, classes, Composer, escaping, sessions, PDO |
+| [JuniorPlus](JuniorPlus.md) | 25 | Validation, CSRF, uploads, DI, ORMs, queues, static analysis, testing |
+| [Middle](Middle.md) | 25 | Profiling, JIT, persistent runtimes, transactions, caching, code generators |
+| [Senior](Senior.md) | 25 | Version upgrades, architecture, generator maintainability, scaling, supply chain |

@@ -2,12 +2,14 @@
 
 The indented Sass syntax and SCSS syntax for authoring CSS.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — How do SCSS and the indented Sass syntax relate?
-- [JuniorPlus](JuniorPlus.md) — How does a Sass variable differ from a CSS custom property?
-- [Middle](Middle.md) — Why might a stylesheet library expose a small set of configurable tokens?
-- [Senior](Senior.md) — How would you detect a Sass refactor that changes generated CSS behavior?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Variables, nesting, partials, @use, mixins, functions, maps, loops |
+| [JuniorPlus](JuniorPlus.md) | 25 | @forward, module configuration, custom properties, @extend risks, migration |
+| [Middle](Middle.md) | 25 | Module architecture, runtime tokens, cascade layers, testing, Dart Sass upgrades |
+| [Senior](Senior.md) | 25 | Need for Sass, multi-product systems, breaking changes, refactor verification |
 
 ## Related reading
 

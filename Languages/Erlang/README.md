@@ -2,9 +2,11 @@
 
 Processes, message passing, and concurrent simulations on the BEAM.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — How do two Erlang processes exchange data?
-- [JuniorPlus](JuniorPlus.md) — What happens to an unmatched message in a selective receive?
-- [Middle](Middle.md) — How can a simulation avoid mixing positions from different time steps?
-- [Senior](Senior.md) — What evidence would justify changing process granularity in a BEAM simulation?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Processes, atoms, pattern matching, messages, links, monitors, OTP basics |
+| [JuniorPlus](JuniorPlus.md) | 25 | gen_server, supervisors, ETS, exits, logger, Dialyzer, mailbox health |
+| [Middle](Middle.md) | 25 | Schedulers, NIFs, process granularity, backpressure, distribution, releases |
+| [Senior](Senior.md) | 25 | Supervision design, partitions, protocol versioning, overload, capacity planning |

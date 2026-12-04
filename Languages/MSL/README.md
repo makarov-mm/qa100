@@ -2,12 +2,14 @@
 
 Metal shader functions, argument bindings, and host–device data contracts.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What does a Metal kernel function do?
-- [JuniorPlus](JuniorPlus.md) — How does a buffer index connect a Metal shader argument to application code?
-- [Middle](Middle.md) — How should a kernel handle a rounded-up grid size?
-- [Senior](Senior.md) — How would you validate an MSL port of an existing simulation kernel?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Function types, address spaces, bindings, stage_in, kernels, dispatch |
+| [JuniorPlus](JuniorPlus.md) | 25 | Bounds guards, struct layout, triple buffering, storage modes, fast math |
+| [Middle](Middle.md) | 25 | Simulation pipelines, unified memory, binary archives, ray tracing, tests |
+| [Senior](Senior.md) | 25 | Porting from CUDA/OpenCL, validation, cross-API backends, thermal limits |
 
 ## Related reading
 

@@ -2,9 +2,11 @@
 
 Shell pipelines, quoting, and Linux delivery scripts.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — Why quote a variable expansion used as a path?
-- [JuniorPlus](JuniorPlus.md) — How do you forward a script's original arguments to another command?
-- [Middle](Middle.md) — Why can a pipeline appear successful after its producer fails?
-- [Senior](Senior.md) — How would you test a Bash release script's failure handling?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Quoting, word splitting, exit statuses, tests, loops, redirection, functions |
+| [JuniorPlus](JuniorPlus.md) | 25 | Option parsing, parameter expansion, traps, subshells, find/xargs, locking |
+| [Middle](Middle.md) | 25 | Strict mode limits, atomic deploys, signals, timeouts, retries, testing |
+| [Senior](Senior.md) | 25 | Release script safety, standards, CI injection, portability, migration |

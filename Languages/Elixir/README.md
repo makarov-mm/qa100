@@ -2,9 +2,11 @@
 
 Functional transformations, OTP state, and simulation workloads on the BEAM.
 
-Starter collection with one interview question per level.
+100 interview questions with worked answers.
 
-- [Junior](Junior.md) — What does rebinding a variable do to its previously referenced list?
-- [JuniorPlus](JuniorPlus.md) — When would you use Enum.map instead of Enum.each?
-- [Middle](Middle.md) — How can a GenServer serialize updates to simulation settings?
-- [Senior](Senior.md) — When might one GenServer become a bottleneck for a numerical simulation?
+| Level | Questions | Topics |
+| --- | ---: | --- |
+| [Junior](Junior.md) | 25 | Data types, pattern matching, pipes, modules, Enum, errors, Mix, ExUnit |
+| [JuniorPlus](JuniorPlus.md) | 25 | GenServer, supervisors, streams, protocols, Ecto changesets, LiveView, Mox |
+| [Middle](Middle.md) | 25 | Process architecture, ETS, Broadway, Nx, PubSub, clustering, macros |
+| [Senior](Senior.md) | 25 | Simulation supervision, tick consistency, LiveView vs JS, deployments, types |
